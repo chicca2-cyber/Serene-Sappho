@@ -74,7 +74,7 @@ powershell -ExecutionPolicy Bypass -File .\tools\crea_portatile.ps1
 
 ## Design & Trasparenza sullo Sviluppo
 
-L'intera identità visiva di **Aura Music Player** — dall'impaginazione delle plance alle due skin (*Industrial* e *Classic*), fino al design dei controlli tattili e al flusso d'uso — è stata **interamente ideata e progettata da me**.
+La **seconda skin (*Industrial*)** — dall'impaginazione delle plance e del *VinylDeck* fino al design dei controlli tattili — è stata **interamente ideata e progettata da me**, mentre la skin iniziale (*Classic*) nasce semplicemente come layout scuro di base ispirato ai tradizionali player streaming in stile Spotify.
 
 La stesura del codice sorgente (React, TypeScript, Electron e motori DSP Web Audio) è stata invece realizzata con l'assistenza dell'Intelligenza Artificiale, guidata passo dopo passo nella struttura dei moduli e **verificata manualmente** attraverso test funzionali diretti sull'applicazione.
 
