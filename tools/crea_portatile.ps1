@@ -1,5 +1,5 @@
 ﻿param(
-    [string]$OutDir = (Join-Path (Split-Path -Parent $PSScriptRoot) "release\Aura-Music-Player-Portable")
+    [string]$OutDir = (Join-Path (Split-Path -Parent $PSScriptRoot) "release\Serene-Sappho-Portable")
 )
 
 $ErrorActionPreference = "Stop"
@@ -7,7 +7,7 @@ $ErrorActionPreference = "Stop"
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $outDir = $OutDir
 
-Write-Host "=== FASE P2: Creazione Build Portatile Aura Music Player ==="
+Write-Host "=== FASE P2: Creazione Build Portatile Serene Sappho ==="
 Write-Host "Repository: $repoRoot"
 Write-Host "Output:     $outDir"
 
@@ -67,7 +67,7 @@ try {
     }
 
     $electronExe = Join-Path $outDir "electron.exe"
-    Rename-Item -LiteralPath $electronExe -NewName "Aura Music Player.exe" -Force
+    Rename-Item -LiteralPath $electronExe -NewName "Serene Sappho.exe" -Force
 
     # (d) Copia dist e TUTTO il contenuto di dist-electron in resources\app (nessun filtro per data)
     $appDir = Join-Path $outDir "resources\app"
@@ -77,7 +77,7 @@ try {
     Copy-Item -LiteralPath $distDir -Destination (Join-Path $appDir "dist") -Recurse -Force
     Copy-Item -LiteralPath $distElectronDir -Destination (Join-Path $appDir "dist-electron") -Recurse -Force
 
-    # (e) Scrive in resources\app un package.json con soli name = "aura-music-player", version e main = "dist-electron/main.js", SENZA productName e SENZA BOM
+    # (e) Scrive in resources\app un package.json con name compatibile userData ("aura-music-player") per preservare le librerie già salvate
     $sourcePkg = Get-Content -LiteralPath (Join-Path $repoRoot "package.json") -Raw | ConvertFrom-Json
     $pkgObj = [ordered]@{
         name    = "aura-music-player"

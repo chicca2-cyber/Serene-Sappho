@@ -206,7 +206,7 @@ function createWindow() {
     height: 800,
     minWidth: 980,
     minHeight: 640,
-    title: 'Aura Music Player',
+    title: 'Serene Sappho',
     backgroundColor: '#F6F4EF',
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),

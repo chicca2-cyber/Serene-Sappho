@@ -56,10 +56,10 @@ export const IndustrialSidebar: React.FC<IndustrialSidebarProps> = ({
           </button>
           <div>
             <h1 className="font-extrabold text-base tracking-tight text-[#2E2B2A] uppercase">
-              Aura Player
+              Serene Sappho
             </h1>
             <p className="text-[10px] text-[#7A7368] font-mono font-bold tracking-wider">
-              INDUSTRIAL DECK // 2.0
+              MUSIC PLAYER // INDUSTRIAL
             </p>
           </div>
         </div>

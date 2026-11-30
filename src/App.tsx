@@ -571,7 +571,7 @@ export const App: React.FC = () => {
     }
 
     const confirmed = window.confirm(
-      `Rimuovere "${track.title}" dalla libreria di Aura Music Player?\n\nIl file audio sul disco NON verrà eliminato.`
+      `Rimuovere "${track.title}" dalla libreria di Serene Sappho?\n\nIl file audio sul disco NON verrà eliminato.`
     );
     if (!confirmed) return;
 

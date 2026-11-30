@@ -113,7 +113,7 @@ export const VinylDeck: React.FC<VinylDeckProps> = ({ currentTrack, isPlaying })
                 <div className="w-full h-full relative bg-gradient-to-br from-[#2D2A28] via-[#1E1C1B] to-[#121110] text-[#DF5830]">
                   <Music2 className="w-7 h-7 min-[1400px]:w-10 min-[1400px]:h-10 opacity-85 absolute left-1/2 top-[21%] -translate-x-1/2 -translate-y-1/2" />
                   <span className="text-[12px] min-[1400px]:text-[15.5px] font-mono text-[#A89F91] tracking-[0.18em] font-bold whitespace-nowrap absolute left-1/2 bottom-[22%] -translate-x-1/2 translate-y-1/2">
-                    AURA HI-FI
+                    SERENE HI-FI
                   </span>
                 </div>
               )}

@@ -1,6 +1,6 @@
-# Aura Music Player
+# Serene Sappho
 
-Lettore musicale desktop ad alta fedeltà per Windows basato su **Electron**, **React 19**, **TypeScript**, **Vite** e **Tailwind CSS v4**, con motore Web Audio API lineare, doppia skin (`Industrial` E-Ink/Tape Deck e `Classic` Dark Hi-Fi) e moduli DSP digitali a innesto completamente disaccoppiati.
+Lettore musicale desktop (*Music Player*) ad alta fedeltà per Windows della famiglia **Serene**, basato su **Electron**, **React 19**, **TypeScript**, **Vite** e **Tailwind CSS v4**, con motore Web Audio API lineare, doppia skin (`Industrial` E-Ink/Tape Deck e `Classic` Dark Hi-Fi) e moduli DSP digitali a innesto completamente disaccoppiati.
 
 ## Caratteristiche Principali
 
@@ -44,7 +44,7 @@ npm test
 
 ### Packaging Portatile Windows
 
-Lo script `tools/crea_portatile.ps1` assembla una cartella portatile pronta all'uso in `release/Aura-Music-Player-Portable` (percorso personalizzabile tramite `-OutDir`):
+Lo script `tools/crea_portatile.ps1` assembla una cartella portatile pronta all'uso in `release/Serene-Sappho-Portable` (percorso personalizzabile tramite `-OutDir`):
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\tools\crea_portatile.ps1
@@ -77,6 +77,8 @@ powershell -ExecutionPolicy Bypass -File .\tools\crea_portatile.ps1
 La **seconda skin (*Industrial*)** — dall'impaginazione delle plance e del *VinylDeck* fino al design dei controlli tattili — è stata **interamente ideata e progettata da me**, mentre la skin iniziale (*Classic*) nasce semplicemente come layout scuro di base ispirato ai tradizionali player streaming in stile Spotify.
 
 La stesura del codice sorgente (React, TypeScript, Electron e motori DSP Web Audio) è stata invece realizzata con l'assistenza dell'Intelligenza Artificiale, guidata passo dopo passo nella struttura dei moduli e **verificata manualmente** attraverso test funzionali diretti sull'applicazione.
+
+*(Nota tecnica: il progetto nasce internamente con nome in codice `Aura Music Player`, per cui le chiavi `localStorage` e la cartella dati locale mantengono i prefissi originali per preservare la compatibilità delle librerie salvate.)*
 
 ## Feedback, Segnalazioni e Miglioramenti
 

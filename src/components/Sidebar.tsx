@@ -55,8 +55,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <Music className="w-5 h-5 text-black" />
           </button>
           <div>
-            <h1 className="font-bold text-base tracking-wide text-white">Aura Player</h1>
-            <p className="text-[11px] text-zinc-400 font-medium">Desktop Hi-Fi</p>
+            <h1 className="font-bold text-base tracking-wide text-white">Serene Sappho</h1>
+            <p className="text-[11px] text-zinc-400 font-medium">Music Player</p>
           </div>
         </div>
       </div>

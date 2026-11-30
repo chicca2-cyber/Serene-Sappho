@@ -1,8 +1,8 @@
 @echo off
-title Aura Music Player
+title Serene Sappho
 cd /d "%~dp0"
 set "PATH=%LOCALAPPDATA%\Programs\nodejs;%PATH%"
 echo ===================================================
-echo   Avvio di Aura Music Player in corso...
+echo   Avvio di Serene Sappho in corso...
 echo ===================================================
 call "%LOCALAPPDATA%\Programs\nodejs\npm.cmd" run dev
